@@ -1,0 +1,106 @@
+* { box-sizing: border-box; }
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #F4F4F4;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+}
+header {
+    background-color: #031fbe;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+.cabecera-imagen {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.cabecera-imagen img {
+    width: 15px;
+    height: 10px;
+    margin-right: 15px;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+}
+nav a { color: white; text-decoration: none; }
+main { padding: 0 2rem 2rem 2rem; flex: 1; }
+.contenedor-principal h1 { text-align: center; }
+.contenedor-tarjetas-productos {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+.tarjeta {
+    border: 2px solid #CCC;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 300px;
+    text-align: center;
+    background-color: #F9F9F9;
+}
+html, body {
+    height: 100%;
+    min-height: 100vh;
+    margin: 0;
+}
+body {
+    display: flex;
+    flex-direction: column;
+}
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+header img { width: 300px; height: 110px; }
+main { padding: 2rem; flex: 1; }
+fieldset {
+    background-color: #F4F1ED;
+    color: rgb(15, 15, 15);
+    border: 9px solid rgb(248, 247, 245);
+    border-radius: 7px;
+    width: 400px;
+}
+legend { color: darkblue; font-weight: bold; }
+.elemento-formulario {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+.imagen-incidencia {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+.botones-formulario {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+footer {
+    background-color: #02096b;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}

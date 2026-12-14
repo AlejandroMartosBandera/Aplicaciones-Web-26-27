@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Tu Nombre y Apellidos">
+    <title>TecnoFix</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+     <img src="Imagenes/logo.png" alt="Logo TecnoFix">
+     <h1>TecnoFix</h1>
+    </header>
+    <main>
+        <div class="Presentación"></div>
+        <h2>Presentación</h2>
+        <p>Ofrecemos soluciones infórmaticas para particulares y empresas</p>
+        <ul>
+            <li>Reparación de Ordenadores</li>
+            <li>Instalación de Sistemas Operativos</li>
+            <li>Mantenimiento de equipos informáticos</li>
+        </ul>
+        <div class="Servicios"></div>
+        <h2>Nuestros Servicios</h2>
+        <div class="tarjeta Flexbox">
+            <div class="tarjeta"></div>
+            <div class="tarjeta servicios"></div>
+            <img src="Imagenes/instalacion.png" alt="Instalación de Sistemas Operativos">
+            <img src="Imagenes/mantenimiento.png" alt="Mantenimiento de equipos informáticos">
+            <img src= "Imagenes/reparacion.png" alt="Reparación de Ordenadores">
+        </div>
+        <div class="Tarifas">
+                <h2>Tarifas</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Servicios</th>
+                            <th>Precio</th>
+                    </thead>
+                    <tr><td>Reparación</td><td>30€</td></tr>
+                    <tr><td>Instalación</td><td>25€</td></tr>
+                    <tr><td>Mantenimiento</td><td>20€</td></tr>
+                </table>
+            </div>
+        <div class="Contacto">"Formulario"</div>
+        <h2 class="Form">Formulario</h2>
+        <fieldset>
+            <legend>Datos de Solicitud</legend>
+            <div class="elemento-formulario">
+                    <label for="nombre">Nombre *:</label>
+                    <input type="name" id="nombre" name="nombre" placeholder="Escribe aqui tu nombre">
+                    <label for="correo">Correo electrónico *:</label>
+                    <input type="email" id="correo" name="correo" placeholder="Escribe tu correo">
+                    <label for="Servicio"> Servicio*: </label>
+                     <select id="Servicio" name="Servicio" required>
+                          <option value="Reparación">Reparación de Ordenadores</option>
+                        <option value="Instalación">Instalación de Sistemas Operativos</option>
+                        <option value="Mantenimiento"> Mantenimiento de equipos informáticos </option>
+                     </select>
+                      <label for="descripcion">Descripción de la incidencia *:</label>
+                    <textarea id="descripcion" name="descripcion" required></textarea>
+            <div class="botones">
+                <input type="button" value="Enviar">
+                <input type="button" value="Limpiar">
+            </div>
+        </fieldset>
+
+       
+    </main>
+    <footer>
+         © TecnoFix · Servicios informáticos
+    </footer>
+</body>
+</html>
