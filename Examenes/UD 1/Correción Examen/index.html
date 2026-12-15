@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Nombre Apellidos">
+  <title>TecnoFix</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <div class="cabecera">
+      <img src="Imagenes/logo.png" alt="Logotipo de TecnoFix">
+      <h1>TecnoFix</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#tarifas">Tarifas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="bloque" id="inicio">
+      <h2>Tu servicio técnico de confianza</h2>
+      <p>Ofrecemos soluciones informáticas para particulares y empresas.</p>
+      <ul>
+        <li>Reparación de ordenadores.</li>
+        <li>Instalación de sistemas operativos.</li>
+        <li>Mantenimiento de equipos informáticos.</li>
+      </ul>
+    </div>
+
+    <div class="bloque" id="servicios">
+      <h2>Nuestros servicios</h2>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <img src="Imagenes/reparacion.png" alt="Servicio de reparación de ordenadores">
+          <h3>Reparación</h3>
+          <p>Reparamos tu ordenador.</p>
+        </div>
+        <div class="tarjeta">
+          <img src="Imagenes/instalacion.png" alt="Servicio de instalación de sistemas operativos">
+          <h3>Instalación</h3>
+          <p>Instalamos tu sistema.</p>
+        </div>
+        <div class="tarjeta">
+          <img src="Imagenes/mantenimiento.png" alt="Servicio de mantenimiento de equipos informáticos">
+          <h3>Mantenimiento</h3>
+          <p>Ponemos a punto tu equipo.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bloque" id="tarifas">
+      <h2>Tarifas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Servicio</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Reparación</td>
+            <td>30 €</td>
+          </tr>
+          <tr>
+            <td>Instalación</td>
+            <td>25 €</td>
+          </tr>
+          <tr>
+            <td>Mantenimiento</td>
+            <td>20 €</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="bloque" id="contacto">
+      <h2>Solicita asistencia técnica</h2>
+      <form action="#contacto" method="post">
+        <fieldset>
+          <legend>Datos de solicitud</legend>
+
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" required>
+
+          <label for="correo">Correo electrónico:</label>
+          <input type="email" id="correo" name="correo" required>
+
+          <label for="servicio">Servicio:</label>
+          <select id="servicio" name="servicio" required>
+            <option value="">Selecciona un servicio</option>
+            <option value="reparacion">Reparación</option>
+            <option value="instalacion">Instalación</option>
+            <option value="mantenimiento">Mantenimiento</option>
+          </select>
+
+          <label for="descripcion">Descripción:</label>
+          <textarea id="descripcion" name="descripcion" rows="3" required></textarea>
+
+          <div class="botones">
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+          </div>
+        </fieldset>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; TecnoFix · Servicios informáticos</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #eef0f3;
+  color: #333;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 15px;
+}
+
+.bloque {
+  background-color: #fff;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  text-align: center;
+  color: #263e59;
+}
+
+/* Cabecera y menú */
+header,
+footer {
+  background-color: #263e59;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+
+.cabecera {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.cabecera img {
+  width: 80px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Galería */
+.tarjetas {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.tarjeta {
+  width: 220px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.tarjeta img {
+  width: 100%;
+}
+
+/* Tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #426b90;
+  color: #fff;
+}
+
+table tr:nth-child(even) {
+  background-color: #e6edf4;
+}
+
+/* Formulario */
+input,
+select,
+textarea {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.botones {
+  text-align: center;
+}
